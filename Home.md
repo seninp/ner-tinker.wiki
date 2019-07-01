@@ -1,4 +1,6 @@
-[Python tutorial for CRF](http://www.albertauyeung.com/post/python-sequence-labelling-with-crf/)
+[Python tutorial for CRF #1](http://www.albertauyeung.com/post/python-sequence-labelling-with-crf/)
+
+[Python tutorial for CRF #2](https://sklearn-crfsuite.readthedocs.io/en/latest/tutorial.html#let-s-use-conll-2002-data-to-build-a-ner-system)
 
 login to Jupyter in a Docker with 
 ```console
