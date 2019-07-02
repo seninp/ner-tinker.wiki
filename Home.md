@@ -1,6 +1,14 @@
-[Python tutorial for CRF #1](http://www.albertauyeung.com/post/python-sequence-labelling-with-crf/)
+[CRFSuite sequence labeling](http://www.albertauyeung.com/post/python-sequence-labelling-with-crf/)
 
-[Python tutorial for CRF #2](https://sklearn-crfsuite.readthedocs.io/en/latest/tutorial.html#let-s-use-conll-2002-data-to-build-a-ner-system)
+[CRFSuite CoNLL dataset](https://sklearn-crfsuite.readthedocs.io/en/latest/tutorial.html#let-s-use-conll-2002-data-to-build-a-ner-system)
+
+[CRFSuite for hackers](https://nlpforhackers.io/crf-pos-tagger)
+
+[KDNuggets CRFSuite NER](https://www.kdnuggets.com/2018/10/named-entity-recognition-classification-scikit-learn.html)
+
+[ELI5 for CRFSuite](https://eli5.readthedocs.io/en/latest/tutorials/sklearn_crfsuite.html)
+
+[Joblib Git](https://github.com/joblib/joblib)
 
 login to Jupyter in a Docker with 
 ```console
